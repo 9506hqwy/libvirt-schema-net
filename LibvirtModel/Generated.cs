@@ -7046,6 +7046,10 @@ namespace Libvirt.Model {
         
         private bool backupSpecified;
         
+        private VirYesNo sparsify;
+        
+        private bool sparsifySpecified;
+        
         private DomainbackupDisksDiskType type;
         
         private bool typeSpecified;
@@ -7117,6 +7121,26 @@ namespace Libvirt.Model {
             }
             set {
                 this.backupSpecified = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("sparsify")]
+        public VirYesNo Sparsify {
+            get {
+                return this.sparsify;
+            }
+            set {
+                this.sparsify = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool SparsifySpecified {
+            get {
+                return this.sparsifySpecified;
+            }
+            set {
+                this.sparsifySpecified = value;
             }
         }
         
@@ -7282,6 +7306,8 @@ namespace Libvirt.Model {
         
         private string file;
         
+        private string fdgroup;
+        
         private DomainDevSeclabel[] seclabel;
         
         private DomainbackupBackupEncryption encryption;
@@ -7295,6 +7321,16 @@ namespace Libvirt.Model {
             }
             set {
                 this.file = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("fdgroup")]
+        public string Fdgroup {
+            get {
+                return this.fdgroup;
+            }
+            set {
+                this.fdgroup = value;
             }
         }
         
@@ -7333,6 +7369,8 @@ namespace Libvirt.Model {
         
         private string file;
         
+        private string fdgroup;
+        
         private DomainDevSeclabel[] seclabel;
         
         private DomainbackupBackupEncryption encryption;
@@ -7346,6 +7384,16 @@ namespace Libvirt.Model {
             }
             set {
                 this.file = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("fdgroup")]
+        public string Fdgroup {
+            get {
+                return this.fdgroup;
+            }
+            set {
+                this.fdgroup = value;
             }
         }
         
@@ -11746,11 +11794,17 @@ namespace Libvirt.Model {
         [System.Xml.Serialization.XmlEnumAttribute(Name="pci-bridge")]
         PciBridge,
         
+        [System.Xml.Serialization.XmlEnumAttribute(Name="pcie-downstream-port")]
+        PcieDownstreamPort,
+        
         [System.Xml.Serialization.XmlEnumAttribute(Name="pcie-pci-bridge")]
         PciePciBridge,
         
         [System.Xml.Serialization.XmlEnumAttribute(Name="pcie-root-port")]
         PcieRootPort,
+        
+        [System.Xml.Serialization.XmlEnumAttribute(Name="pcie-upstream-port")]
+        PcieUpstreamPort,
         
         [System.Xml.Serialization.XmlEnumAttribute(Name="pxb")]
         Pxb,
@@ -11775,6 +11829,14 @@ namespace Libvirt.Model {
         private string chassis;
         
         private string port;
+        
+        private DomainControllerTargetSpeed speed;
+        
+        private bool speedSpecified;
+        
+        private DomainControllerTargetWidth width;
+        
+        private bool widthSpecified;
         
         private string busNr;
         
@@ -11819,6 +11881,46 @@ namespace Libvirt.Model {
             }
             set {
                 this.port = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("speed")]
+        public DomainControllerTargetSpeed Speed {
+            get {
+                return this.speed;
+            }
+            set {
+                this.speed = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool SpeedSpecified {
+            get {
+                return this.speedSpecified;
+            }
+            set {
+                this.speedSpecified = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("width")]
+        public DomainControllerTargetWidth Width {
+            get {
+                return this.width;
+            }
+            set {
+                this.width = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool WidthSpecified {
+            get {
+                return this.widthSpecified;
+            }
+            set {
+                this.widthSpecified = value;
             }
         }
         
@@ -11901,6 +12003,48 @@ namespace Libvirt.Model {
                 this.memReserveSpecified = value;
             }
         }
+    }
+    
+    public enum DomainControllerTargetSpeed {
+        
+        [System.Xml.Serialization.XmlEnumAttribute(Name="16")]
+        N16,
+        
+        [System.Xml.Serialization.XmlEnumAttribute(Name="2.5")]
+        N2o5,
+        
+        [System.Xml.Serialization.XmlEnumAttribute(Name="32")]
+        N32,
+        
+        [System.Xml.Serialization.XmlEnumAttribute(Name="5")]
+        N5,
+        
+        [System.Xml.Serialization.XmlEnumAttribute(Name="64")]
+        N64,
+        
+        [System.Xml.Serialization.XmlEnumAttribute(Name="8")]
+        N8,
+    }
+    
+    public enum DomainControllerTargetWidth {
+        
+        [System.Xml.Serialization.XmlEnumAttribute(Name="1")]
+        N1,
+        
+        [System.Xml.Serialization.XmlEnumAttribute(Name="16")]
+        N16,
+        
+        [System.Xml.Serialization.XmlEnumAttribute(Name="2")]
+        N2,
+        
+        [System.Xml.Serialization.XmlEnumAttribute(Name="32")]
+        N32,
+        
+        [System.Xml.Serialization.XmlEnumAttribute(Name="4")]
+        N4,
+        
+        [System.Xml.Serialization.XmlEnumAttribute(Name="8")]
+        N8,
     }
     
     public enum DomainControllerType {
@@ -14753,6 +14897,10 @@ namespace Libvirt.Model {
         
         private string dev;
         
+        private VirYesNo acceptReadOnlyDev;
+        
+        private bool acceptReadOnlyDevSpecified;
+        
         private StorageReservations reservations;
         
         private string dir;
@@ -14934,6 +15082,26 @@ namespace Libvirt.Model {
             }
             set {
                 this.dev = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("accept-read-only-dev")]
+        public VirYesNo AcceptReadOnlyDev {
+            get {
+                return this.acceptReadOnlyDev;
+            }
+            set {
+                this.acceptReadOnlyDev = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool AcceptReadOnlyDevSpecified {
+            get {
+                return this.acceptReadOnlyDevSpecified;
+            }
+            set {
+                this.acceptReadOnlyDevSpecified = value;
             }
         }
         
@@ -16973,6 +17141,10 @@ namespace Libvirt.Model {
         
         private string dev;
         
+        private VirYesNo acceptReadOnlyDev;
+        
+        private bool acceptReadOnlyDevSpecified;
+        
         private StorageReservations reservations;
         
         private string dir;
@@ -17154,6 +17326,26 @@ namespace Libvirt.Model {
             }
             set {
                 this.dev = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("accept-read-only-dev")]
+        public VirYesNo AcceptReadOnlyDev {
+            get {
+                return this.acceptReadOnlyDev;
+            }
+            set {
+                this.acceptReadOnlyDev = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool AcceptReadOnlyDevSpecified {
+            get {
+                return this.acceptReadOnlyDevSpecified;
+            }
+            set {
+                this.acceptReadOnlyDevSpecified = value;
             }
         }
         
@@ -17723,6 +17915,10 @@ namespace Libvirt.Model {
         
         private string dev;
         
+        private VirYesNo acceptReadOnlyDev;
+        
+        private bool acceptReadOnlyDevSpecified;
+        
         private StorageReservations reservations;
         
         private string dir;
@@ -17904,6 +18100,26 @@ namespace Libvirt.Model {
             }
             set {
                 this.dev = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("accept-read-only-dev")]
+        public VirYesNo AcceptReadOnlyDev {
+            get {
+                return this.acceptReadOnlyDev;
+            }
+            set {
+                this.acceptReadOnlyDev = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool AcceptReadOnlyDevSpecified {
+            get {
+                return this.acceptReadOnlyDevSpecified;
+            }
+            set {
+                this.acceptReadOnlyDevSpecified = value;
             }
         }
         
@@ -18425,6 +18641,10 @@ namespace Libvirt.Model {
         
         private string dev;
         
+        private VirYesNo acceptReadOnlyDev;
+        
+        private bool acceptReadOnlyDevSpecified;
+        
         private StorageReservations reservations;
         
         private string dir;
@@ -18606,6 +18826,26 @@ namespace Libvirt.Model {
             }
             set {
                 this.dev = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("accept-read-only-dev")]
+        public VirYesNo AcceptReadOnlyDev {
+            get {
+                return this.acceptReadOnlyDev;
+            }
+            set {
+                this.acceptReadOnlyDev = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool AcceptReadOnlyDevSpecified {
+            get {
+                return this.acceptReadOnlyDevSpecified;
+            }
+            set {
+                this.acceptReadOnlyDevSpecified = value;
             }
         }
         
@@ -19260,6 +19500,10 @@ namespace Libvirt.Model {
         
         private bool dpofuaSpecified;
         
+        private VirOnOff fua;
+        
+        private bool fuaSpecified;
+        
         [System.Xml.Serialization.XmlAttributeAttribute("dev")]
         public string Dev {
             get {
@@ -19367,6 +19611,26 @@ namespace Libvirt.Model {
             }
             set {
                 this.dpofuaSpecified = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("fua")]
+        public VirOnOff Fua {
+            get {
+                return this.fua;
+            }
+            set {
+                this.fua = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool FuaSpecified {
+            get {
+                return this.fuaSpecified;
+            }
+            set {
+                this.fuaSpecified = value;
             }
         }
     }
@@ -25599,6 +25863,10 @@ namespace Libvirt.Model {
         
         private bool iommufdSpecified;
         
+        private VirOnOff ats;
+        
+        private bool atsSpecified;
+        
         private ulong queues;
         
         private bool queuesSpecified;
@@ -25626,10 +25894,6 @@ namespace Libvirt.Model {
         private VirOnOff iommu;
         
         private bool iommuSpecified;
-        
-        private VirOnOff ats;
-        
-        private bool atsSpecified;
         
         private VirOnOff packed;
         
@@ -25698,6 +25962,26 @@ namespace Libvirt.Model {
             }
             set {
                 this.iommufdSpecified = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("ats")]
+        public VirOnOff Ats {
+            get {
+                return this.ats;
+            }
+            set {
+                this.ats = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool AtsSpecified {
+            get {
+                return this.atsSpecified;
+            }
+            set {
+                this.atsSpecified = value;
             }
         }
         
@@ -25838,26 +26122,6 @@ namespace Libvirt.Model {
             }
             set {
                 this.iommuSpecified = value;
-            }
-        }
-        
-        [System.Xml.Serialization.XmlAttributeAttribute("ats")]
-        public VirOnOff Ats {
-            get {
-                return this.ats;
-            }
-            set {
-                this.ats = value;
-            }
-        }
-        
-        [System.Xml.Serialization.XmlIgnoreAttribute()]
-        public bool AtsSpecified {
-            get {
-                return this.atsSpecified;
-            }
-            set {
-                this.atsSpecified = value;
             }
         }
         
@@ -27470,6 +27734,20 @@ namespace Libvirt.Model {
         
         private bool dmaTranslationSpecified;
         
+        private VirOnOff scalableMode;
+        
+        private bool scalableModeSpecified;
+        
+        private VirOnOff fsts;
+        
+        private bool fstsSpecified;
+        
+        private string pasidBits;
+        
+        private VirOnOff svm;
+        
+        private bool svmSpecified;
+        
         private VirOnOff xtsup;
         
         private bool xtsupSpecified;
@@ -27615,6 +27893,76 @@ namespace Libvirt.Model {
             }
             set {
                 this.dmaTranslationSpecified = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("scalable_mode")]
+        public VirOnOff ScalableMode {
+            get {
+                return this.scalableMode;
+            }
+            set {
+                this.scalableMode = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool ScalableModeSpecified {
+            get {
+                return this.scalableModeSpecified;
+            }
+            set {
+                this.scalableModeSpecified = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("fsts")]
+        public VirOnOff Fsts {
+            get {
+                return this.fsts;
+            }
+            set {
+                this.fsts = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool FstsSpecified {
+            get {
+                return this.fstsSpecified;
+            }
+            set {
+                this.fstsSpecified = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("pasid_bits")]
+        public string PasidBits {
+            get {
+                return this.pasidBits;
+            }
+            set {
+                this.pasidBits = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("svm")]
+        public VirOnOff Svm {
+            get {
+                return this.svm;
+            }
+            set {
+                this.svm = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool SvmSpecified {
+            get {
+                return this.svmSpecified;
+            }
+            set {
+                this.svmSpecified = value;
             }
         }
         
@@ -31279,6 +31627,10 @@ namespace Libvirt.Model {
         
         private string dev;
         
+        private VirYesNo acceptReadOnlyDev;
+        
+        private bool acceptReadOnlyDevSpecified;
+        
         private StorageReservations reservations;
         
         private string dir;
@@ -31460,6 +31812,26 @@ namespace Libvirt.Model {
             }
             set {
                 this.dev = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("accept-read-only-dev")]
+        public VirYesNo AcceptReadOnlyDev {
+            get {
+                return this.acceptReadOnlyDev;
+            }
+            set {
+                this.acceptReadOnlyDev = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool AcceptReadOnlyDevSpecified {
+            get {
+                return this.acceptReadOnlyDevSpecified;
+            }
+            set {
+                this.acceptReadOnlyDevSpecified = value;
             }
         }
         
@@ -37591,6 +37963,14 @@ namespace Libvirt.Model {
         
         private string debug;
         
+        private VirYesNo backup;
+        
+        private bool backupSpecified;
+        
+        private VirYesNo fsync;
+        
+        private bool fsyncSpecified;
+        
         private DomainTpmBackendVersion version;
         
         private bool versionSpecified;
@@ -37682,6 +38062,46 @@ namespace Libvirt.Model {
             }
             set {
                 this.debug = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("backup")]
+        public VirYesNo Backup {
+            get {
+                return this.backup;
+            }
+            set {
+                this.backup = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool BackupSpecified {
+            get {
+                return this.backupSpecified;
+            }
+            set {
+                this.backupSpecified = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("fsync")]
+        public VirYesNo Fsync {
+            get {
+                return this.fsync;
+            }
+            set {
+                this.fsync = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool FsyncSpecified {
+            get {
+                return this.fsyncSpecified;
+            }
+            set {
+                this.fsyncSpecified = value;
             }
         }
         
@@ -46721,6 +47141,10 @@ namespace Libvirt.Model {
         
         private bool iommufdSpecified;
         
+        private VirOnOff ats;
+        
+        private bool atsSpecified;
+        
         [System.Xml.Serialization.XmlAttributeAttribute("name")]
         public HostdevDriverName Name {
             get {
@@ -46768,6 +47192,26 @@ namespace Libvirt.Model {
             }
             set {
                 this.iommufdSpecified = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlAttributeAttribute("ats")]
+        public VirOnOff Ats {
+            get {
+                return this.ats;
+            }
+            set {
+                this.ats = value;
+            }
+        }
+        
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool AtsSpecified {
+            get {
+                return this.atsSpecified;
+            }
+            set {
+                this.atsSpecified = value;
             }
         }
     }

@@ -802,7 +802,7 @@ public class DomainTest : TestBase
     public void DomainControllerModelName()
     {
         var values = Enum.GetValues(typeof(DomainControllerModelName));
-        Assert.HasCount(10, values);
+        Assert.HasCount(12, values);
     }
 
     [TestMethod]
@@ -825,6 +825,20 @@ public class DomainTest : TestBase
 ";
 
         this.AssertXml<DomainControllerTarget>(expected);
+    }
+
+    [TestMethod]
+    public void DomainControllerTargetSpeed()
+    {
+        var values = Enum.GetValues(typeof(DomainControllerTargetSpeed));
+        Assert.HasCount(6, values);
+    }
+
+    [TestMethod]
+    public void DomainControllerTargetWidth()
+    {
+        var values = Enum.GetValues(typeof(DomainControllerTargetWidth));
+        Assert.HasCount(6, values);
     }
 
     [TestMethod]

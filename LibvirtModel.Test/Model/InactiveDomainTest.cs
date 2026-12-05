@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class InactiveDomainTest : TestBase
 {
@@ -36,3 +37,4 @@ public class InactiveDomainTest : TestBase
         this.AssertXml<InactiveDomainOsType>(expected);
     }
 }
+#pragma warning restore CA1515

@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 public class TestBase
 {
     internal const string XMLDECL = "<?xml version=\"1.0\" encoding=\"utf-8\"?>";
@@ -23,3 +24,4 @@ public class TestBase
     }
 #pragma warning restore CA1822
 }
+#pragma warning restore CA1515

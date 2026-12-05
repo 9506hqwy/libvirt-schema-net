@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class DomainCapsTest : TestBase
 {
@@ -61,7 +62,7 @@ public class DomainCapsTest : TestBase
     [TestMethod]
     public void DomainCapabilitiesCpuCustomModelUsable()
     {
-        var values = Enum.GetValues(typeof(DomainCapabilitiesCpuCustomModelUsable));
+        var values = Enum.GetValues<DomainCapabilitiesCpuCustomModelUsable>();
         Assert.HasCount(3, values);
     }
 
@@ -90,7 +91,7 @@ public class DomainCapsTest : TestBase
     [TestMethod]
     public void DomainCapabilitiesCpuModeName()
     {
-        var values = Enum.GetValues(typeof(DomainCapabilitiesCpuModeName));
+        var values = Enum.GetValues<DomainCapabilitiesCpuModeName>();
         Assert.HasCount(4, values);
     }
 
@@ -350,7 +351,7 @@ public class DomainCapsTest : TestBase
     [TestMethod]
     public void DomainCapabilitiesSgxSectionsSectionUnit()
     {
-        var values = Enum.GetValues(typeof(DomainCapabilitiesSgxSectionsSectionUnit));
+        var values = Enum.GetValues<DomainCapabilitiesSgxSectionsSectionUnit>();
         Assert.HasCount(1, values);
     }
 
@@ -368,7 +369,7 @@ public class DomainCapsTest : TestBase
     [TestMethod]
     public void DomainCapabilitiesSgxSectionSizeUnit()
     {
-        var values = Enum.GetValues(typeof(DomainCapabilitiesSgxSectionSizeUnit));
+        var values = Enum.GetValues<DomainCapabilitiesSgxSectionSizeUnit>();
         Assert.HasCount(1, values);
     }
 
@@ -515,3 +516,4 @@ public class DomainCapsTest : TestBase
         this.AssertXml<DomainCapabilitiesVcpu>(expected);
     }
 }
+#pragma warning restore CA1515

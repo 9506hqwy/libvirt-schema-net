@@ -1,19 +1,20 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class NwFilterTest : TestBase
 {
     [TestMethod]
     public void ActionType()
     {
-        var values = Enum.GetValues(typeof(ActionType));
+        var values = Enum.GetValues<ActionType>();
         Assert.HasCount(5, values);
     }
 
     [TestMethod]
     public void Boolean()
     {
-        var values = Enum.GetValues(typeof(Libvirt.Model.Boolean));
+        var values = Enum.GetValues<Libvirt.Model.Boolean>();
         Assert.HasCount(6, values);
     }
 
@@ -314,3 +315,4 @@ public class NwFilterTest : TestBase
         this.AssertXml<FilterRuleVlan>(expected);
     }
 }
+#pragma warning restore CA1515

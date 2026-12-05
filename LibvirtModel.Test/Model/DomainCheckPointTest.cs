@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class DomainCheckPointTest : TestBase
 {
@@ -39,7 +40,7 @@ public class DomainCheckPointTest : TestBase
     [TestMethod]
     public void DomaincheckpointDiskcheckpointCheckpoint()
     {
-        var values = Enum.GetValues(typeof(DomaincheckpointDiskcheckpointCheckpoint));
+        var values = Enum.GetValues<DomaincheckpointDiskcheckpointCheckpoint>();
         Assert.HasCount(2, values);
     }
 
@@ -54,3 +55,4 @@ public class DomainCheckPointTest : TestBase
         this.AssertXml<DomaincheckpointParent>(expected);
     }
 }
+#pragma warning restore CA1515

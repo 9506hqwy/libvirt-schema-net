@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test;
 
+#pragma warning disable CA1515
 [TestClass]
 public class PoolTest
 {
@@ -122,3 +123,4 @@ public class PoolTest
         Assert.IsNotNull(xml);
     }
 }
+#pragma warning restore CA1515

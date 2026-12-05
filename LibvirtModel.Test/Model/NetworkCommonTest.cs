@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class NetworkCommonTest : TestBase
 {
@@ -83,7 +84,7 @@ public class NetworkCommonTest : TestBase
     [TestMethod]
     public void NetworkportVirtualportType()
     {
-        var values = Enum.GetValues(typeof(NetworkportVirtualportType));
+        var values = Enum.GetValues<NetworkportVirtualportType>();
         Assert.HasCount(4, values);
     }
 
@@ -123,14 +124,15 @@ public class NetworkCommonTest : TestBase
     [TestMethod]
     public void NetworkVlanTagNativeMode()
     {
-        var values = Enum.GetValues(typeof(NetworkVlanTagNativeMode));
+        var values = Enum.GetValues<NetworkVlanTagNativeMode>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void NetworkVlanTrunk()
     {
-        var values = Enum.GetValues(typeof(NetworkVlanTrunk));
+        var values = Enum.GetValues<NetworkVlanTrunk>();
         Assert.HasCount(1, values);
     }
 }
+#pragma warning restore CA1515

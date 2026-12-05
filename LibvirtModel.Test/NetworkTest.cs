@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test;
 
+#pragma warning disable CA1515
 [TestClass]
 public class NetworkTest
 {
@@ -18,3 +19,4 @@ public class NetworkTest
         Assert.IsNotNull(xml);
     }
 }
+#pragma warning restore CA1515

@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class DomainTest : TestBase
 {
@@ -17,7 +18,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainAiaValue()
     {
-        var values = Enum.GetValues(typeof(DomainAiaValue));
+        var values = Enum.GetValues<DomainAiaValue>();
         Assert.HasCount(3, values);
     }
 
@@ -46,7 +47,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void CrashOptions()
     {
-        var values = Enum.GetValues(typeof(CrashOptions));
+        var values = Enum.GetValues<CrashOptions>();
         Assert.HasCount(7, values);
     }
 
@@ -97,7 +98,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainAddressType()
     {
-        var values = Enum.GetValues(typeof(DomainAddressType));
+        var values = Enum.GetValues<DomainAddressType>();
         Assert.HasCount(11, values);
     }
 
@@ -115,7 +116,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainAudioDriver()
     {
-        var values = Enum.GetValues(typeof(DomainAudioDriver));
+        var values = Enum.GetValues<DomainAudioDriver>();
         Assert.HasCount(4, values);
     }
 
@@ -144,7 +145,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainAudioInputSettingsFormat()
     {
-        var values = Enum.GetValues(typeof(DomainAudioInputSettingsFormat));
+        var values = Enum.GetValues<DomainAudioInputSettingsFormat>();
         Assert.HasCount(7, values);
     }
 
@@ -162,7 +163,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainAudioType()
     {
-        var values = Enum.GetValues(typeof(DomainAudioType));
+        var values = Enum.GetValues<DomainAudioType>();
         Assert.HasCount(11, values);
     }
 
@@ -433,7 +434,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainCapabilitiespolicy()
     {
-        var values = Enum.GetValues(typeof(DomainCapabilitiespolicy));
+        var values = Enum.GetValues<DomainCapabilitiespolicy>();
         Assert.HasCount(3, values);
     }
 
@@ -638,7 +639,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainCfpcValue()
     {
-        var values = Enum.GetValues(typeof(DomainCfpcValue));
+        var values = Enum.GetValues<DomainCfpcValue>();
         Assert.HasCount(3, values);
     }
 
@@ -667,7 +668,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainChannelTargetType()
     {
-        var values = Enum.GetValues(typeof(DomainChannelTargetType));
+        var values = Enum.GetValues<DomainChannelTargetType>();
         Assert.HasCount(3, values);
     }
 
@@ -696,14 +697,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainClockBasis()
     {
-        var values = Enum.GetValues(typeof(DomainClockBasis));
+        var values = Enum.GetValues<DomainClockBasis>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void DomainClockOffset()
     {
-        var values = Enum.GetValues(typeof(DomainClockOffset));
+        var values = Enum.GetValues<DomainClockOffset>();
         Assert.HasCount(5, values);
     }
 
@@ -754,7 +755,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainCodecType()
     {
-        var values = Enum.GetValues(typeof(DomainCodecType));
+        var values = Enum.GetValues<DomainCodecType>();
         Assert.HasCount(3, values);
     }
 
@@ -794,14 +795,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainControllerModelAttr()
     {
-        var values = Enum.GetValues(typeof(DomainControllerModelAttr));
+        var values = Enum.GetValues<DomainControllerModelAttr>();
         Assert.HasCount(41, values);
     }
 
     [TestMethod]
     public void DomainControllerModelName()
     {
-        var values = Enum.GetValues(typeof(DomainControllerModelName));
+        var values = Enum.GetValues<DomainControllerModelName>();
         Assert.HasCount(12, values);
     }
 
@@ -830,21 +831,21 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainControllerTargetSpeed()
     {
-        var values = Enum.GetValues(typeof(DomainControllerTargetSpeed));
+        var values = Enum.GetValues<DomainControllerTargetSpeed>();
         Assert.HasCount(6, values);
     }
 
     [TestMethod]
     public void DomainControllerTargetWidth()
     {
-        var values = Enum.GetValues(typeof(DomainControllerTargetWidth));
+        var values = Enum.GetValues<DomainControllerTargetWidth>();
         Assert.HasCount(6, values);
     }
 
     [TestMethod]
     public void DomainControllerType()
     {
-        var values = Enum.GetValues(typeof(DomainControllerType));
+        var values = Enum.GetValues<DomainControllerType>();
         Assert.HasCount(11, values);
     }
 
@@ -895,7 +896,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainCputuneCachetuneCacheType()
     {
-        var values = Enum.GetValues(typeof(DomainCputuneCachetuneCacheType));
+        var values = Enum.GetValues<DomainCputuneCachetuneCacheType>();
         Assert.HasCount(3, values);
     }
 
@@ -935,7 +936,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainCputuneEmulatorschedScheduler()
     {
-        var values = Enum.GetValues(typeof(DomainCputuneEmulatorschedScheduler));
+        var values = Enum.GetValues<DomainCputuneEmulatorschedScheduler>();
         Assert.HasCount(4, values);
     }
 
@@ -975,7 +976,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainCputuneIothreadschedScheduler()
     {
-        var values = Enum.GetValues(typeof(DomainCputuneIothreadschedScheduler));
+        var values = Enum.GetValues<DomainCputuneIothreadschedScheduler>();
         Assert.HasCount(4, values);
     }
 
@@ -1037,7 +1038,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainCputuneVcpuschedScheduler()
     {
-        var values = Enum.GetValues(typeof(DomainCputuneVcpuschedScheduler));
+        var values = Enum.GetValues<DomainCputuneVcpuschedScheduler>();
         Assert.HasCount(4, values);
     }
 
@@ -1066,7 +1067,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainCryptoBackendModel()
     {
-        var values = Enum.GetValues(typeof(DomainCryptoBackendModel));
+        var values = Enum.GetValues<DomainCryptoBackendModel>();
         Assert.HasCount(2, values);
     }
 
@@ -1260,7 +1261,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainDevicesRngRngBackendModel()
     {
-        var values = Enum.GetValues(typeof(DomainDevicesRngRngBackendModel));
+        var values = Enum.GetValues<DomainDevicesRngRngBackendModel>();
         Assert.HasCount(3, values);
     }
 
@@ -1289,28 +1290,28 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainDevSeclabelLabelskip()
     {
-        var values = Enum.GetValues(typeof(DomainDevSeclabelLabelskip));
+        var values = Enum.GetValues<DomainDevSeclabelLabelskip>();
         Assert.HasCount(1, values);
     }
 
     [TestMethod]
     public void DomainDetectZeroes()
     {
-        var values = Enum.GetValues(typeof(DomainDetectZeroes));
+        var values = Enum.GetValues<DomainDetectZeroes>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void DomainDiscard()
     {
-        var values = Enum.GetValues(typeof(DomainDiscard));
+        var values = Enum.GetValues<DomainDiscard>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void DomainDevSeclabelRelabel()
     {
-        var values = Enum.GetValues(typeof(DomainDevSeclabelRelabel));
+        var values = Enum.GetValues<DomainDevSeclabelRelabel>();
         Assert.HasCount(2, values);
     }
 
@@ -1350,7 +1351,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainDiskAuthSecretType()
     {
-        var values = Enum.GetValues(typeof(DomainDiskAuthSecretType));
+        var values = Enum.GetValues<DomainDiskAuthSecretType>();
         Assert.HasCount(2, values);
     }
 
@@ -1401,7 +1402,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainDiskBackingStoreType()
     {
-        var values = Enum.GetValues(typeof(DomainDiskBackingStoreType));
+        var values = Enum.GetValues<DomainDiskBackingStoreType>();
         Assert.HasCount(9, values);
     }
 
@@ -1419,7 +1420,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainDiskDevice()
     {
-        var values = Enum.GetValues(typeof(DomainDiskDevice));
+        var values = Enum.GetValues<DomainDiskDevice>();
         Assert.HasCount(4, values);
     }
 
@@ -1481,7 +1482,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainDiskDriverStatisticsLatencyHistogramType()
     {
-        var values = Enum.GetValues(typeof(DomainDiskDriverStatisticsLatencyHistogramType));
+        var values = Enum.GetValues<DomainDiskDriverStatisticsLatencyHistogramType>();
         Assert.HasCount(4, values);
     }
 
@@ -1499,7 +1500,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainDiskDriverType()
     {
-        var values = Enum.GetValues(typeof(DomainDiskDriverType));
+        var values = Enum.GetValues<DomainDiskDriverType>();
         Assert.HasCount(18, values);
     }
 
@@ -1583,14 +1584,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainDiskMirrorJob()
     {
-        var values = Enum.GetValues(typeof(DomainDiskMirrorJob));
+        var values = Enum.GetValues<DomainDiskMirrorJob>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void DomainDiskMirrorReady()
     {
-        var values = Enum.GetValues(typeof(DomainDiskMirrorReady));
+        var values = Enum.GetValues<DomainDiskMirrorReady>();
         Assert.HasCount(3, values);
     }
 
@@ -1619,7 +1620,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainDiskModel()
     {
-        var values = Enum.GetValues(typeof(DomainDiskModel));
+        var values = Enum.GetValues<DomainDiskModel>();
         Assert.HasCount(5, values);
     }
 
@@ -1681,7 +1682,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainDiskSourceNetworkHostTransport()
     {
-        var values = Enum.GetValues(typeof(DomainDiskSourceNetworkHostTransport));
+        var values = Enum.GetValues<DomainDiskSourceNetworkHostTransport>();
         Assert.HasCount(3, values);
     }
 
@@ -1776,7 +1777,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainDiskSourceType()
     {
-        var values = Enum.GetValues(typeof(DomainDiskSourceType));
+        var values = Enum.GetValues<DomainDiskSourceType>();
         Assert.HasCount(2, values);
     }
 
@@ -1794,14 +1795,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainDiskTargetBus()
     {
-        var values = Enum.GetValues(typeof(DomainDiskTargetBus));
+        var values = Enum.GetValues<DomainDiskTargetBus>();
         Assert.HasCount(10, values);
     }
 
     [TestMethod]
     public void DomainDiskTargetTray()
     {
-        var values = Enum.GetValues(typeof(DomainDiskTargetTray));
+        var values = Enum.GetValues<DomainDiskTargetTray>();
         Assert.HasCount(2, values);
     }
 
@@ -1819,35 +1820,35 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainDiskType()
     {
-        var values = Enum.GetValues(typeof(DomainDiskType));
+        var values = Enum.GetValues<DomainDiskType>();
         Assert.HasCount(9, values);
     }
 
     [TestMethod]
     public void DomainDriverCache()
     {
-        var values = Enum.GetValues(typeof(DomainDriverCache));
+        var values = Enum.GetValues<DomainDriverCache>();
         Assert.HasCount(6, values);
     }
 
     [TestMethod]
     public void DomainDriverErrorPolicy()
     {
-        var values = Enum.GetValues(typeof(DomainDriverErrorPolicy));
+        var values = Enum.GetValues<DomainDriverErrorPolicy>();
         Assert.HasCount(4, values);
     }
 
     [TestMethod]
     public void DomainDriverIo()
     {
-        var values = Enum.GetValues(typeof(DomainDriverIo));
+        var values = Enum.GetValues<DomainDriverIo>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void DomainDriverRerrorPolicy()
     {
-        var values = Enum.GetValues(typeof(DomainDriverRerrorPolicy));
+        var values = Enum.GetValues<DomainDriverRerrorPolicy>();
         Assert.HasCount(3, values);
     }
 
@@ -1931,7 +1932,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainFeaturesGicVersion()
     {
-        var values = Enum.GetValues(typeof(DomainFeaturesGicVersion));
+        var values = Enum.GetValues<DomainFeaturesGicVersion>();
         Assert.HasCount(3, values);
     }
 
@@ -2125,21 +2126,21 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainFilesystemAccessmode()
     {
-        var values = Enum.GetValues(typeof(DomainFilesystemAccessmode));
+        var values = Enum.GetValues<DomainFilesystemAccessmode>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void DomainFilesystemModel()
     {
-        var values = Enum.GetValues(typeof(DomainFilesystemModel));
+        var values = Enum.GetValues<DomainFilesystemModel>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void DomainFilesystemMultidevs()
     {
-        var values = Enum.GetValues(typeof(DomainFilesystemMultidevs));
+        var values = Enum.GetValues<DomainFilesystemMultidevs>();
         Assert.HasCount(4, values);
     }
 
@@ -2179,7 +2180,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainFilesystemType()
     {
-        var values = Enum.GetValues(typeof(DomainFilesystemType));
+        var values = Enum.GetValues<DomainFilesystemType>();
         Assert.HasCount(6, values);
     }
 
@@ -2208,7 +2209,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainFsBinaryCacheMode()
     {
-        var values = Enum.GetValues(typeof(DomainFsBinaryCacheMode));
+        var values = Enum.GetValues<DomainFsBinaryCacheMode>();
         Assert.HasCount(2, values);
     }
 
@@ -2248,7 +2249,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainFsBinarySandboxMode()
     {
-        var values = Enum.GetValues(typeof(DomainFsBinarySandboxMode));
+        var values = Enum.GetValues<DomainFsBinarySandboxMode>();
         Assert.HasCount(2, values);
     }
 
@@ -2277,21 +2278,21 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainFsDriverFormat()
     {
-        var values = Enum.GetValues(typeof(DomainFsDriverFormat));
+        var values = Enum.GetValues<DomainFsDriverFormat>();
         Assert.HasCount(17, values);
     }
 
     [TestMethod]
     public void DomainFsDriverType()
     {
-        var values = Enum.GetValues(typeof(DomainFsDriverType));
+        var values = Enum.GetValues<DomainFsDriverType>();
         Assert.HasCount(7, values);
     }
 
     [TestMethod]
     public void DomainFsDriverWrpolicy()
     {
-        var values = Enum.GetValues(typeof(DomainFsDriverWrpolicy));
+        var values = Enum.GetValues<DomainFsDriverWrpolicy>();
         Assert.HasCount(1, values);
     }
 
@@ -2331,28 +2332,28 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainGraphicChannelMode()
     {
-        var values = Enum.GetValues(typeof(DomainGraphicChannelMode));
+        var values = Enum.GetValues<DomainGraphicChannelMode>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void DomainGraphicChannelName()
     {
-        var values = Enum.GetValues(typeof(DomainGraphicChannelName));
+        var values = Enum.GetValues<DomainGraphicChannelName>();
         Assert.HasCount(8, values);
     }
 
     [TestMethod]
     public void DomainGraphicConnected()
     {
-        var values = Enum.GetValues(typeof(DomainGraphicConnected));
+        var values = Enum.GetValues<DomainGraphicConnected>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void DomainGraphicDefaultMode()
     {
-        var values = Enum.GetValues(typeof(DomainGraphicDefaultMode));
+        var values = Enum.GetValues<DomainGraphicDefaultMode>();
         Assert.HasCount(3, values);
     }
 
@@ -2392,7 +2393,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainGraphicImageCompression()
     {
-        var values = Enum.GetValues(typeof(DomainGraphicImageCompression));
+        var values = Enum.GetValues<DomainGraphicImageCompression>();
         Assert.HasCount(6, values);
     }
 
@@ -2410,7 +2411,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainGraphicJpegCompression()
     {
-        var values = Enum.GetValues(typeof(DomainGraphicJpegCompression));
+        var values = Enum.GetValues<DomainGraphicJpegCompression>();
         Assert.HasCount(3, values);
     }
 
@@ -2428,7 +2429,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainGraphicListenType()
     {
-        var values = Enum.GetValues(typeof(DomainGraphicListenType));
+        var values = Enum.GetValues<DomainGraphicListenType>();
         Assert.HasCount(4, values);
     }
 
@@ -2446,7 +2447,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainGraphicSharePolicy()
     {
-        var values = Enum.GetValues(typeof(DomainGraphicSharePolicy));
+        var values = Enum.GetValues<DomainGraphicSharePolicy>();
         Assert.HasCount(3, values);
     }
 
@@ -2464,14 +2465,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainGraphicStreamingMode()
     {
-        var values = Enum.GetValues(typeof(DomainGraphicStreamingMode));
+        var values = Enum.GetValues<DomainGraphicStreamingMode>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void DomainGraphicType()
     {
-        var values = Enum.GetValues(typeof(DomainGraphicType));
+        var values = Enum.GetValues<DomainGraphicType>();
         Assert.HasCount(7, values);
     }
 
@@ -2489,7 +2490,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainGraphicZlibCompression()
     {
-        var values = Enum.GetValues(typeof(DomainGraphicZlibCompression));
+        var values = Enum.GetValues<DomainGraphicZlibCompression>();
         Assert.HasCount(3, values);
     }
 
@@ -2507,7 +2508,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainGeometryTrans()
     {
-        var values = Enum.GetValues(typeof(DomainGeometryTrans));
+        var values = Enum.GetValues<DomainGeometryTrans>();
         Assert.HasCount(3, values);
     }
 
@@ -2536,14 +2537,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainHostdevMode()
     {
-        var values = Enum.GetValues(typeof(DomainHostdevMode));
+        var values = Enum.GetValues<DomainHostdevMode>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void DomainHostdevModel()
     {
-        var values = Enum.GetValues(typeof(DomainHostdevModel));
+        var values = Enum.GetValues<DomainHostdevModel>();
         Assert.HasCount(6, values);
     }
 
@@ -2605,7 +2606,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainHostdevSourceGuestReset()
     {
-        var values = Enum.GetValues(typeof(DomainHostdevSourceGuestReset));
+        var values = Enum.GetValues<DomainHostdevSourceGuestReset>();
         Assert.HasCount(3, values);
     }
 
@@ -2623,7 +2624,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainHostdevSourceProtocol()
     {
-        var values = Enum.GetValues(typeof(DomainHostdevSourceProtocol));
+        var values = Enum.GetValues<DomainHostdevSourceProtocol>();
         Assert.HasCount(3, values);
     }
 
@@ -2641,7 +2642,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainHostdevType()
     {
-        var values = Enum.GetValues(typeof(DomainHostdevType));
+        var values = Enum.GetValues<DomainHostdevType>();
         Assert.HasCount(8, values);
     }
 
@@ -2659,7 +2660,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainHptResizing()
     {
-        var values = Enum.GetValues(typeof(DomainHptResizing));
+        var values = Enum.GetValues<DomainHptResizing>();
         Assert.HasCount(3, values);
     }
 
@@ -2688,14 +2689,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainHubType()
     {
-        var values = Enum.GetValues(typeof(DomainHubType));
+        var values = Enum.GetValues<DomainHubType>();
         Assert.HasCount(1, values);
     }
 
     [TestMethod]
     public void Virttype()
     {
-        var values = Enum.GetValues(typeof(Virttype));
+        var values = Enum.GetValues<Virttype>();
         Assert.HasCount(15, values);
     }
 
@@ -2768,7 +2769,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainHypervMode()
     {
-        var values = Enum.GetValues(typeof(DomainHypervMode));
+        var values = Enum.GetValues<DomainHypervMode>();
         Assert.HasCount(3, values);
     }
 
@@ -2951,7 +2952,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainIbsValue()
     {
-        var values = Enum.GetValues(typeof(DomainIbsValue));
+        var values = Enum.GetValues<DomainIbsValue>();
         Assert.HasCount(5, values);
     }
 
@@ -3002,7 +3003,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainInputBus()
     {
-        var values = Enum.GetValues(typeof(DomainInputBus));
+        var values = Enum.GetValues<DomainInputBus>();
         Assert.HasCount(4, values);
     }
 
@@ -3020,7 +3021,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainInputModel()
     {
-        var values = Enum.GetValues(typeof(DomainInputModel));
+        var values = Enum.GetValues<DomainInputModel>();
         Assert.HasCount(3, values);
     }
 
@@ -3038,21 +3039,21 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainInputSourceGrab()
     {
-        var values = Enum.GetValues(typeof(DomainInputSourceGrab));
+        var values = Enum.GetValues<DomainInputSourceGrab>();
         Assert.HasCount(1, values);
     }
 
     [TestMethod]
     public void DomainInputSourceGrabToggle()
     {
-        var values = Enum.GetValues(typeof(DomainInputSourceGrabToggle));
+        var values = Enum.GetValues<DomainInputSourceGrabToggle>();
         Assert.HasCount(6, values);
     }
 
     [TestMethod]
     public void DomainInputType()
     {
-        var values = Enum.GetValues(typeof(DomainInputType));
+        var values = Enum.GetValues<DomainInputType>();
         Assert.HasCount(5, values);
     }
 
@@ -3092,7 +3093,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainInterfaceBackendType()
     {
-        var values = Enum.GetValues(typeof(DomainInterfaceBackendType));
+        var values = Enum.GetValues<DomainInterfaceBackendType>();
         Assert.HasCount(2, values);
     }
 
@@ -3143,14 +3144,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainInterfaceDriverName()
     {
-        var values = Enum.GetValues(typeof(DomainInterfaceDriverName));
+        var values = Enum.GetValues<DomainInterfaceDriverName>();
         Assert.HasCount(5, values);
     }
 
     [TestMethod]
     public void DomainInterfaceDriverTxmode()
     {
-        var values = Enum.GetValues(typeof(DomainInterfaceDriverTxmode));
+        var values = Enum.GetValues<DomainInterfaceDriverTxmode>();
         Assert.HasCount(2, values);
     }
 
@@ -3190,7 +3191,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainInterfaceLinkState()
     {
-        var values = Enum.GetValues(typeof(DomainInterfaceLinkState));
+        var values = Enum.GetValues<DomainInterfaceLinkState>();
         Assert.HasCount(2, values);
     }
 
@@ -3208,7 +3209,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainInterfaceMacType()
     {
-        var values = Enum.GetValues(typeof(DomainInterfaceMacType));
+        var values = Enum.GetValues<DomainInterfaceMacType>();
         Assert.HasCount(2, values);
     }
 
@@ -3237,7 +3238,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainInterfacePortForwardProto()
     {
-        var values = Enum.GetValues(typeof(DomainInterfacePortForwardProto));
+        var values = Enum.GetValues<DomainInterfacePortForwardProto>();
         Assert.HasCount(2, values);
     }
 
@@ -3277,7 +3278,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainInterfaceSourceAddressType()
     {
-        var values = Enum.GetValues(typeof(DomainInterfaceSourceAddressType));
+        var values = Enum.GetValues<DomainInterfaceSourceAddressType>();
         Assert.HasCount(2, values);
     }
 
@@ -3328,7 +3329,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainInterfaceType()
     {
-        var values = Enum.GetValues(typeof(DomainInterfaceType));
+        var values = Enum.GetValues<DomainInterfaceType>();
         Assert.HasCount(15, values);
     }
 
@@ -3346,7 +3347,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainInterfaceVirtualportType()
     {
-        var values = Enum.GetValues(typeof(DomainInterfaceVirtualportType));
+        var values = Enum.GetValues<DomainInterfaceVirtualportType>();
         Assert.HasCount(4, values);
     }
 
@@ -3375,7 +3376,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainIoapicDriver()
     {
-        var values = Enum.GetValues(typeof(DomainIoapicDriver));
+        var values = Enum.GetValues<DomainIoapicDriver>();
         Assert.HasCount(2, values);
     }
 
@@ -3426,7 +3427,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainIommuDriverGranuleMode()
     {
-        var values = Enum.GetValues(typeof(DomainIommuDriverGranuleMode));
+        var values = Enum.GetValues<DomainIommuDriverGranuleMode>();
         Assert.HasCount(1, values);
 
     }
@@ -3434,7 +3435,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainIommuModel()
     {
-        var values = Enum.GetValues(typeof(DomainIommuModel));
+        var values = Enum.GetValues<DomainIommuModel>();
         Assert.HasCount(4, values);
     }
 
@@ -3518,7 +3519,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainKeywrapCipherName()
     {
-        var values = Enum.GetValues(typeof(DomainKeywrapCipherName));
+        var values = Enum.GetValues<DomainKeywrapCipherName>();
         Assert.HasCount(2, values);
     }
 
@@ -3613,7 +3614,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainLaunchSecurityType()
     {
-        var values = Enum.GetValues(typeof(DomainLaunchSecurityType));
+        var values = Enum.GetValues<DomainLaunchSecurityType>();
         Assert.HasCount(4, values);
     }
 
@@ -3642,21 +3643,21 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainLxcsharensShareipcType()
     {
-        var values = Enum.GetValues(typeof(DomainLxcsharensShareipcType));
+        var values = Enum.GetValues<DomainLxcsharensShareipcType>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void DomainLxcsharensSharenetType()
     {
-        var values = Enum.GetValues(typeof(DomainLxcsharensSharenetType));
+        var values = Enum.GetValues<DomainLxcsharensSharenetType>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void DomainLxcsharensShareutsType()
     {
-        var values = Enum.GetValues(typeof(DomainLxcsharensShareutsType));
+        var values = Enum.GetValues<DomainLxcsharensShareutsType>();
         Assert.HasCount(2, values);
     }
 
@@ -3696,7 +3697,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainMemballoonModel()
     {
-        var values = Enum.GetValues(typeof(DomainMemballoonModel));
+        var values = Enum.GetValues<DomainMemballoonModel>();
         Assert.HasCount(5, values);
     }
 
@@ -3747,7 +3748,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainMemoryBackingAccessMode()
     {
-        var values = Enum.GetValues(typeof(DomainMemoryBackingAccessMode));
+        var values = Enum.GetValues<DomainMemoryBackingAccessMode>();
         Assert.HasCount(2, values);
     }
 
@@ -3765,7 +3766,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainMemoryBackingAllocationMode()
     {
-        var values = Enum.GetValues(typeof(DomainMemoryBackingAllocationMode));
+        var values = Enum.GetValues<DomainMemoryBackingAllocationMode>();
         Assert.HasCount(2, values);
     }
 
@@ -3838,7 +3839,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainMemoryBackingSourceType()
     {
-        var values = Enum.GetValues(typeof(DomainMemoryBackingSourceType));
+        var values = Enum.GetValues<DomainMemoryBackingSourceType>();
         Assert.HasCount(3, values);
     }
 
@@ -3856,14 +3857,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainMemorydevAccess()
     {
-        var values = Enum.GetValues(typeof(DomainMemorydevAccess));
+        var values = Enum.GetValues<DomainMemorydevAccess>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void DomainMemorydevModel()
     {
-        var values = Enum.GetValues(typeof(DomainMemorydevModel));
+        var values = Enum.GetValues<DomainMemorydevModel>();
         Assert.HasCount(5, values);
     }
 
@@ -4002,7 +4003,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainMousemodeMode()
     {
-        var values = Enum.GetValues(typeof(DomainMousemodeMode));
+        var values = Enum.GetValues<DomainMousemodeMode>();
         Assert.HasCount(2, values);
     }
 
@@ -4020,7 +4021,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainMsrsUnknown()
     {
-        var values = Enum.GetValues(typeof(DomainMsrsUnknown));
+        var values = Enum.GetValues<DomainMsrsUnknown>();
         Assert.HasCount(2, values);
     }
 
@@ -4049,7 +4050,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainNumatuneMemnodeMode()
     {
-        var values = Enum.GetValues(typeof(DomainNumatuneMemnodeMode));
+        var values = Enum.GetValues<DomainNumatuneMemnodeMode>();
         Assert.HasCount(4, values);
     }
 
@@ -4067,14 +4068,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainNumatuneMemoryMode()
     {
-        var values = Enum.GetValues(typeof(DomainNumatuneMemoryMode));
+        var values = Enum.GetValues<DomainNumatuneMemoryMode>();
         Assert.HasCount(4, values);
     }
 
     [TestMethod]
     public void DomainNumatuneMemoryPlacement()
     {
-        var values = Enum.GetValues(typeof(DomainNumatuneMemoryPlacement));
+        var values = Enum.GetValues<DomainNumatuneMemoryPlacement>();
         Assert.HasCount(2, values);
     }
 
@@ -4125,7 +4126,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainOsbootdevDev()
     {
-        var values = Enum.GetValues(typeof(DomainOsbootdevDev));
+        var values = Enum.GetValues<DomainOsbootdevDev>();
         Assert.HasCount(4, values);
     }
 
@@ -4165,7 +4166,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainOsFirmwareAttr()
     {
-        var values = Enum.GetValues(typeof(DomainOsFirmwareAttr));
+        var values = Enum.GetValues<DomainOsFirmwareAttr>();
         Assert.HasCount(2, values);
     }
 
@@ -4183,7 +4184,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainOsFirmwareFeatureName()
     {
-        var values = Enum.GetValues(typeof(DomainOsFirmwareFeatureName));
+        var values = Enum.GetValues<DomainOsFirmwareFeatureName>();
         Assert.HasCount(2, values);
     }
 
@@ -4201,7 +4202,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainOsLoaderType()
     {
-        var values = Enum.GetValues(typeof(DomainOsLoaderType));
+        var values = Enum.GetValues<DomainOsLoaderType>();
         Assert.HasCount(2, values);
     }
 
@@ -4263,14 +4264,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainOsnvramSourceMode()
     {
-        var values = Enum.GetValues(typeof(DomainOsnvramSourceMode));
+        var values = Enum.GetValues<DomainOsnvramSourceMode>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void DomainOsOsnvramSourceProtocol()
     {
-        var values = Enum.GetValues(typeof(DomainOsOsnvramSourceProtocol));
+        var values = Enum.GetValues<DomainOsOsnvramSourceProtocol>();
         Assert.HasCount(13, values);
     }
 
@@ -4299,14 +4300,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainOsnvramSourceSlicesSliceType()
     {
-        var values = Enum.GetValues(typeof(DomainOsnvramSourceSlicesSliceType));
+        var values = Enum.GetValues<DomainOsnvramSourceSlicesSliceType>();
         Assert.HasCount(1, values);
     }
 
     [TestMethod]
     public void DomainOsOsnvramType()
     {
-        var values = Enum.GetValues(typeof(DomainOsOsnvramType));
+        var values = Enum.GetValues<DomainOsOsnvramType>();
         Assert.HasCount(9, values);
     }
 
@@ -4324,7 +4325,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainOsTypeArch()
     {
-        var values = Enum.GetValues(typeof(DomainOsTypeArch));
+        var values = Enum.GetValues<DomainOsTypeArch>();
         Assert.HasCount(35, values);
     }
 
@@ -4342,7 +4343,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainPanicModel()
     {
-        var values = Enum.GetValues(typeof(DomainPanicModel));
+        var values = Enum.GetValues<DomainPanicModel>();
         Assert.HasCount(5, values);
     }
 
@@ -4382,7 +4383,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainPerfEventName()
     {
-        var values = Enum.GetValues(typeof(DomainPerfEventName));
+        var values = Enum.GetValues<DomainPerfEventName>();
         Assert.HasCount(22, values);
     }
 
@@ -4444,7 +4445,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainPstoreBackend()
     {
-        var values = Enum.GetValues(typeof(DomainPstoreBackend));
+        var values = Enum.GetValues<DomainPstoreBackend>();
         Assert.HasCount(1, values);
     }
 
@@ -4473,28 +4474,28 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainQemucdevSerialTgtModelName()
     {
-        var values = Enum.GetValues(typeof(DomainQemucdevSerialTgtModelName));
+        var values = Enum.GetValues<DomainQemucdevSerialTgtModelName>();
         Assert.HasCount(9, values);
     }
 
     [TestMethod]
     public void DomainQemucdevTgtDefType()
     {
-        var values = Enum.GetValues(typeof(DomainQemucdevTgtDefType));
+        var values = Enum.GetValues<DomainQemucdevTgtDefType>();
         Assert.HasCount(15, values);
     }
 
     [TestMethod]
     public void DomainQemudeprecationBehavior()
     {
-        var values = Enum.GetValues(typeof(DomainQemudeprecationBehavior));
+        var values = Enum.GetValues<DomainQemudeprecationBehavior>();
         Assert.HasCount(4, values);
     }
 
     [TestMethod]
     public void DomainQemuoverridepropertyType()
     {
-        var values = Enum.GetValues(typeof(DomainQemuoverridepropertyType));
+        var values = Enum.GetValues<DomainQemuoverridepropertyType>();
         Assert.HasCount(5, values);
     }
 
@@ -4512,7 +4513,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainRedirdevBus()
     {
-        var values = Enum.GetValues(typeof(DomainRedirdevBus));
+        var values = Enum.GetValues<DomainRedirdevBus>();
         Assert.HasCount(1, values);
     }
 
@@ -4563,7 +4564,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainRngModel()
     {
-        var values = Enum.GetValues(typeof(DomainRngModel));
+        var values = Enum.GetValues<DomainRngModel>();
         Assert.HasCount(3, values);
     }
 
@@ -4603,7 +4604,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainSbbcValue()
     {
-        var values = Enum.GetValues(typeof(DomainSbbcValue));
+        var values = Enum.GetValues<DomainSbbcValue>();
         Assert.HasCount(3, values);
     }
 
@@ -4621,7 +4622,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainSeclabelType()
     {
-        var values = Enum.GetValues(typeof(DomainSeclabelType));
+        var values = Enum.GetValues<DomainSeclabelType>();
         Assert.HasCount(3, values);
     }
 
@@ -4661,7 +4662,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainSerialProtocolType()
     {
-        var values = Enum.GetValues(typeof(DomainSerialProtocolType));
+        var values = Enum.GetValues<DomainSerialProtocolType>();
         Assert.HasCount(4, values);
     }
 
@@ -4679,7 +4680,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainSgIo()
     {
-        var values = Enum.GetValues(typeof(DomainSgIo));
+        var values = Enum.GetValues<DomainSgIo>();
         Assert.HasCount(2, values);
     }
 
@@ -4719,14 +4720,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainShmemModelType()
     {
-        var values = Enum.GetValues(typeof(DomainShmemModelType));
+        var values = Enum.GetValues<DomainShmemModelType>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void DomainShmemRole()
     {
-        var values = Enum.GetValues(typeof(DomainShmemRole));
+        var values = Enum.GetValues<DomainShmemRole>();
         Assert.HasCount(2, values);
     }
 
@@ -4755,7 +4756,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainSmartcardMode()
     {
-        var values = Enum.GetValues(typeof(DomainSmartcardMode));
+        var values = Enum.GetValues<DomainSmartcardMode>();
         Assert.HasCount(3, values);
     }
 
@@ -4773,14 +4774,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainSmbiosMode()
     {
-        var values = Enum.GetValues(typeof(DomainSmbiosMode));
+        var values = Enum.GetValues<DomainSmbiosMode>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void DomainSnapshot()
     {
-        var values = Enum.GetValues(typeof(DomainSnapshot));
+        var values = Enum.GetValues<DomainSnapshot>();
         Assert.HasCount(4, values);
     }
 
@@ -4820,14 +4821,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainSoundModel()
     {
-        var values = Enum.GetValues(typeof(DomainSoundModel));
+        var values = Enum.GetValues<DomainSoundModel>();
         Assert.HasCount(9, values);
     }
 
     [TestMethod]
     public void DomainStartupPolicy()
     {
-        var values = Enum.GetValues(typeof(DomainStartupPolicy));
+        var values = Enum.GetValues<DomainStartupPolicy>();
         Assert.HasCount(3, values);
     }
 
@@ -4845,7 +4846,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainSysinfoType()
     {
-        var values = Enum.GetValues(typeof(DomainSysinfoType));
+        var values = Enum.GetValues<DomainSysinfoType>();
         Assert.HasCount(2, values);
     }
 
@@ -4874,7 +4875,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainTeamingType()
     {
-        var values = Enum.GetValues(typeof(DomainTeamingType));
+        var values = Enum.GetValues<DomainTeamingType>();
         Assert.HasCount(2, values);
     }
 
@@ -4947,28 +4948,28 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainTimerTickpolicy()
     {
-        var values = Enum.GetValues(typeof(DomainTimerTickpolicy));
+        var values = Enum.GetValues<DomainTimerTickpolicy>();
         Assert.HasCount(4, values);
     }
 
     [TestMethod]
     public void DomainTimerMode()
     {
-        var values = Enum.GetValues(typeof(DomainTimerMode));
+        var values = Enum.GetValues<DomainTimerMode>();
         Assert.HasCount(5, values);
     }
 
     [TestMethod]
     public void DomainTimerName()
     {
-        var values = Enum.GetValues(typeof(DomainTimerName));
+        var values = Enum.GetValues<DomainTimerName>();
         Assert.HasCount(8, values);
     }
 
     [TestMethod]
     public void DomainTimerTrack()
     {
-        var values = Enum.GetValues(typeof(DomainTimerTrack));
+        var values = Enum.GetValues<DomainTimerTrack>();
         Assert.HasCount(4, values);
     }
 
@@ -5096,35 +5097,35 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainTpmBackendSourceMode()
     {
-        var values = Enum.GetValues(typeof(DomainTpmBackendSourceMode));
+        var values = Enum.GetValues<DomainTpmBackendSourceMode>();
         Assert.HasCount(1, values);
     }
 
     [TestMethod]
     public void DomainTpmBackendSourceType()
     {
-        var values = Enum.GetValues(typeof(DomainTpmBackendSourceType));
+        var values = Enum.GetValues<DomainTpmBackendSourceType>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void DomainTpmBackendType()
     {
-        var values = Enum.GetValues(typeof(DomainTpmBackendType));
+        var values = Enum.GetValues<DomainTpmBackendType>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void DomainTpmBackendVersion()
     {
-        var values = Enum.GetValues(typeof(DomainTpmBackendVersion));
+        var values = Enum.GetValues<DomainTpmBackendVersion>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void DomainTpmModel()
     {
-        var values = Enum.GetValues(typeof(DomainTpmModel));
+        var values = Enum.GetValues<DomainTpmModel>();
         Assert.HasCount(4, values);
     }
 
@@ -5164,7 +5165,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainVcpuPlacement()
     {
-        var values = Enum.GetValues(typeof(DomainVcpuPlacement));
+        var values = Enum.GetValues<DomainVcpuPlacement>();
         Assert.HasCount(2, values);
     }
 
@@ -5215,14 +5216,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainVideoDriverName()
     {
-        var values = Enum.GetValues(typeof(DomainVideoDriverName));
+        var values = Enum.GetValues<DomainVideoDriverName>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void DomainVideoDriverVgaconf()
     {
-        var values = Enum.GetValues(typeof(DomainVideoDriverVgaconf));
+        var values = Enum.GetValues<DomainVideoDriverVgaconf>();
         Assert.HasCount(3, values);
     }
 
@@ -5251,7 +5252,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainVideoModelDevice()
     {
-        var values = Enum.GetValues(typeof(DomainVideoModelDevice));
+        var values = Enum.GetValues<DomainVideoModelDevice>();
         Assert.HasCount(6, values);
     }
 
@@ -5269,14 +5270,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainVideoModelType()
     {
-        var values = Enum.GetValues(typeof(DomainVideoModelType));
+        var values = Enum.GetValues<DomainVideoModelType>();
         Assert.HasCount(11, values);
     }
 
     [TestMethod]
     public void DomainVirtioTargetState()
     {
-        var values = Enum.GetValues(typeof(DomainVirtioTargetState));
+        var values = Enum.GetValues<DomainVirtioTargetState>();
         Assert.HasCount(2, values);
     }
 
@@ -5327,7 +5328,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainVsockModel()
     {
-        var values = Enum.GetValues(typeof(DomainVsockModel));
+        var values = Enum.GetValues<DomainVsockModel>();
         Assert.HasCount(3, values);
     }
 
@@ -5345,14 +5346,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void DomainWatchdogAction()
     {
-        var values = Enum.GetValues(typeof(DomainWatchdogAction));
+        var values = Enum.GetValues<DomainWatchdogAction>();
         Assert.HasCount(7, values);
     }
 
     [TestMethod]
     public void DomainWatchdogModel()
     {
-        var values = Enum.GetValues(typeof(DomainWatchdogModel));
+        var values = Enum.GetValues<DomainWatchdogModel>();
         Assert.HasCount(4, values);
     }
 
@@ -5392,7 +5393,7 @@ public class DomainTest : TestBase
     [TestMethod]
     public void LockfailureOptions()
     {
-        var values = Enum.GetValues(typeof(LockfailureOptions));
+        var values = Enum.GetValues<LockfailureOptions>();
         Assert.HasCount(4, values);
     }
 
@@ -5443,14 +5444,14 @@ public class DomainTest : TestBase
     [TestMethod]
     public void OffOptions()
     {
-        var values = Enum.GetValues(typeof(OffOptions));
+        var values = Enum.GetValues<OffOptions>();
         Assert.HasCount(4, values);
     }
 
     [TestMethod]
     public void PflashFormatTypes()
     {
-        var values = Enum.GetValues(typeof(PflashFormatTypes));
+        var values = Enum.GetValues<PflashFormatTypes>();
         Assert.HasCount(2, values);
     }
 
@@ -5578,49 +5579,49 @@ public class DomainTest : TestBase
     [TestMethod]
     public void SysinfoBaseBoardName()
     {
-        var values = Enum.GetValues(typeof(SysinfoBaseBoardName));
+        var values = Enum.GetValues<SysinfoBaseBoardName>();
         Assert.HasCount(6, values);
     }
 
     [TestMethod]
     public void SysinfoBiosName()
     {
-        var values = Enum.GetValues(typeof(SysinfoBiosName));
+        var values = Enum.GetValues<SysinfoBiosName>();
         Assert.HasCount(4, values);
     }
 
     [TestMethod]
     public void SysinfoChassisName()
     {
-        var values = Enum.GetValues(typeof(SysinfoChassisName));
+        var values = Enum.GetValues<SysinfoChassisName>();
         Assert.HasCount(5, values);
     }
 
     [TestMethod]
     public void SysinfoMemoryName()
     {
-        var values = Enum.GetValues(typeof(SysinfoMemoryName));
+        var values = Enum.GetValues<SysinfoMemoryName>();
         Assert.HasCount(10, values);
     }
 
     [TestMethod]
     public void SysinfoProcessorName()
     {
-        var values = Enum.GetValues(typeof(SysinfoProcessorName));
+        var values = Enum.GetValues<SysinfoProcessorName>();
         Assert.HasCount(11, values);
     }
 
     [TestMethod]
     public void SysinfoSystemName()
     {
-        var values = Enum.GetValues(typeof(SysinfoSystemName));
+        var values = Enum.GetValues<SysinfoSystemName>();
         Assert.HasCount(7, values);
     }
 
     [TestMethod]
     public void SysinfoType()
     {
-        var values = Enum.GetValues(typeof(SysinfoType));
+        var values = Enum.GetValues<SysinfoType>();
         Assert.HasCount(2, values);
     }
 
@@ -5800,3 +5801,4 @@ public class DomainTest : TestBase
         this.AssertXml<XenDomainXencmdlineArg>(expected);
     }
 }
+#pragma warning restore CA1515

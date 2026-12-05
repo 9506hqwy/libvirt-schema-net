@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class SecretTest : TestBase
 {
@@ -25,3 +26,4 @@ public class SecretTest : TestBase
         this.AssertXml<SecretUsage>(expected);
     }
 }
+#pragma warning restore CA1515

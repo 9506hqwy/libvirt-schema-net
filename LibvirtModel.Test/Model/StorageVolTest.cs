@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class StorageVolTest : TestBase
 {
@@ -116,7 +117,7 @@ public class StorageVolTest : TestBase
     [TestMethod]
     public void VolTargetFormatType()
     {
-        var values = Enum.GetValues(typeof(VolTargetFormatType));
+        var values = Enum.GetValues<VolTargetFormatType>();
         Assert.HasCount(40, values);
     }
 
@@ -145,7 +146,8 @@ public class StorageVolTest : TestBase
     [TestMethod]
     public void VolType()
     {
-        var values = Enum.GetValues(typeof(VolType));
+        var values = Enum.GetValues<VolType>();
         Assert.HasCount(5, values);
     }
 }
+#pragma warning restore CA1515

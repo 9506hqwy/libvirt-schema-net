@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class NwFilterBindingTest : TestBase
 {
@@ -80,3 +81,4 @@ public class NwFilterBindingTest : TestBase
         this.AssertXml<FilterbindingOwner>(expected);
     }
 }
+#pragma warning restore CA1515

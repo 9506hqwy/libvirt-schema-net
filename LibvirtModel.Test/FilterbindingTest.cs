@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test;
 
+#pragma warning disable CA1515
 [TestClass]
 public class FilterbindingTest
 {
@@ -20,3 +21,4 @@ public class FilterbindingTest
         Assert.IsNotNull(xml);
     }
 }
+#pragma warning restore CA1515

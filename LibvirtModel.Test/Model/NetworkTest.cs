@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class NetworkTest : TestBase
 {
@@ -28,7 +29,7 @@ public class NetworkTest : TestBase
     [TestMethod]
     public void MacTableManager()
     {
-        var values = Enum.GetValues(typeof(MacTableManager));
+        var values = Enum.GetValues<MacTableManager>();
         Assert.HasCount(2, values);
     }
 
@@ -145,7 +146,7 @@ public class NetworkTest : TestBase
     [TestMethod]
     public void NetworkForwardAddressType()
     {
-        var values = Enum.GetValues(typeof(NetworkForwardAddressType));
+        var values = Enum.GetValues<NetworkForwardAddressType>();
         Assert.HasCount(1, values);
     }
 
@@ -163,7 +164,7 @@ public class NetworkTest : TestBase
     [TestMethod]
     public void NetworkForwardMode()
     {
-        var values = Enum.GetValues(typeof(NetworkForwardMode));
+        var values = Enum.GetValues<NetworkForwardMode>();
         Assert.HasCount(8, values);
     }
 
@@ -335,7 +336,7 @@ public class NetworkTest : TestBase
     [TestMethod]
     public void NetworkPortgroupVirtualportType()
     {
-        var values = Enum.GetValues(typeof(NetworkPortgroupVirtualportType));
+        var values = Enum.GetValues<NetworkPortgroupVirtualportType>();
         Assert.HasCount(4, values);
     }
 
@@ -364,7 +365,7 @@ public class NetworkTest : TestBase
     [TestMethod]
     public void NetworkVirtualportType()
     {
-        var values = Enum.GetValues(typeof(NetworkVirtualportType));
+        var values = Enum.GetValues<NetworkVirtualportType>();
         Assert.HasCount(4, values);
     }
 
@@ -379,3 +380,4 @@ public class NetworkTest : TestBase
         this.AssertXml<NetworkVirtualportParameters>(expected);
     }
 }
+#pragma warning restore CA1515

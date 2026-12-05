@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class NetworkPortTest : TestBase
 {
@@ -61,14 +62,14 @@ public class NetworkPortTest : TestBase
     [TestMethod]
     public void NetworkportPlugMode()
     {
-        var values = Enum.GetValues(typeof(NetworkportPlugMode));
+        var values = Enum.GetValues<NetworkportPlugMode>();
         Assert.HasCount(4, values);
     }
 
     [TestMethod]
     public void NetworkportPlugType()
     {
-        var values = Enum.GetValues(typeof(NetworkportPlugType));
+        var values = Enum.GetValues<NetworkportPlugType>();
         Assert.HasCount(4, values);
     }
 
@@ -83,3 +84,4 @@ public class NetworkPortTest : TestBase
         this.AssertXml<NetworkportRxfilters>(expected);
     }
 }
+#pragma warning restore CA1515

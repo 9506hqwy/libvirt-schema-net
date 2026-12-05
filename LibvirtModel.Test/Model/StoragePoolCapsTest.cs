@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class StoragePoolCapsTest : TestBase
 {
@@ -69,3 +70,4 @@ public class StoragePoolCapsTest : TestBase
         this.AssertXml<StoragepoolCapabilitiesPoolDefaultFormat>(expected);
     }
 }
+#pragma warning restore CA1515

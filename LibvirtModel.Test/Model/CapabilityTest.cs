@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class CapabilityTest : TestBase
 {
@@ -63,7 +64,7 @@ public class CapabilityTest : TestBase
     [TestMethod]
     public void CapabilitiesCacheType()
     {
-        var values = Enum.GetValues(typeof(CapabilitiesCacheType));
+        var values = Enum.GetValues<CapabilitiesCacheType>();
         Assert.HasCount(3, values);
     }
 
@@ -424,7 +425,7 @@ public class CapabilityTest : TestBase
     [TestMethod]
     public void CapabilitiesMigrationUriTransportsUriTransport()
     {
-        var values = Enum.GetValues(typeof(CapabilitiesMigrationUriTransportsUriTransport));
+        var values = Enum.GetValues<CapabilitiesMigrationUriTransportsUriTransport>();
         Assert.HasCount(4, values);
     }
 
@@ -505,3 +506,4 @@ public class CapabilityTest : TestBase
         this.AssertXml<CapabilitiesTopologyCells>(expected);
     }
 }
+#pragma warning restore CA1515

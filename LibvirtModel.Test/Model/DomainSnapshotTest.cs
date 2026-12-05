@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class DomainSnapshotTest : TestBase
 {
@@ -17,7 +18,7 @@ public class DomainSnapshotTest : TestBase
     [TestMethod]
     public void DomainsnapshotActive()
     {
-        var values = Enum.GetValues(typeof(DomainsnapshotActive));
+        var values = Enum.GetValues<DomainsnapshotActive>();
         Assert.HasCount(2, values);
     }
 
@@ -79,14 +80,14 @@ public class DomainSnapshotTest : TestBase
     [TestMethod]
     public void StorageFormatBacking()
     {
-        var values = Enum.GetValues(typeof(StorageFormatBacking));
+        var values = Enum.GetValues<StorageFormatBacking>();
         Assert.HasCount(5, values);
     }
 
     [TestMethod]
     public void DomainsnapshotDisksnapshotSnapshot()
     {
-        var values = Enum.GetValues(typeof(DomainsnapshotDisksnapshotSnapshot));
+        var values = Enum.GetValues<DomainsnapshotDisksnapshotSnapshot>();
         Assert.HasCount(4, values);
     }
 
@@ -126,14 +127,14 @@ public class DomainSnapshotTest : TestBase
     [TestMethod]
     public void DomainsnapshotDisksnapshotSourceProtocol()
     {
-        var values = Enum.GetValues(typeof(DomainsnapshotDisksnapshotSourceProtocol));
+        var values = Enum.GetValues<DomainsnapshotDisksnapshotSourceProtocol>();
         Assert.HasCount(13, values);
     }
 
     [TestMethod]
     public void DomainsnapshotDisksnapshotType()
     {
-        var values = Enum.GetValues(typeof(DomainsnapshotDisksnapshotType));
+        var values = Enum.GetValues<DomainsnapshotDisksnapshotType>();
         Assert.HasCount(3, values);
     }
 
@@ -162,7 +163,7 @@ public class DomainSnapshotTest : TestBase
     [TestMethod]
     public void DomainsnapshotMemorySnapshot()
     {
-        var values = Enum.GetValues(typeof(DomainsnapshotMemorySnapshot));
+        var values = Enum.GetValues<DomainsnapshotMemorySnapshot>();
         Assert.HasCount(3, values);
     }
 
@@ -202,7 +203,8 @@ public class DomainSnapshotTest : TestBase
     [TestMethod]
     public void State()
     {
-        var values = Enum.GetValues(typeof(State));
+        var values = Enum.GetValues<State>();
         Assert.HasCount(7, values);
     }
 }
+#pragma warning restore CA1515

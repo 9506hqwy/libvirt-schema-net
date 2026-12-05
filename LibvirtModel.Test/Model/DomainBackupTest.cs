@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class DomainBackupTest : TestBase
 {
@@ -39,14 +40,14 @@ public class DomainBackupTest : TestBase
     [TestMethod]
     public void DomainbackupDisksDiskBackup()
     {
-        var values = Enum.GetValues(typeof(DomainbackupDisksDiskBackup));
+        var values = Enum.GetValues<DomainbackupDisksDiskBackup>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void DomainbackupDisksDiskBackupmode()
     {
-        var values = Enum.GetValues(typeof(DomainbackupDisksDiskBackupmode));
+        var values = Enum.GetValues<DomainbackupDisksDiskBackupmode>();
         Assert.HasCount(2, values);
     }
 
@@ -64,7 +65,7 @@ public class DomainBackupTest : TestBase
     [TestMethod]
     public void DomainbackupDisksDiskDriverType()
     {
-        var values = Enum.GetValues(typeof(DomainbackupDisksDiskDriverType));
+        var values = Enum.GetValues<DomainbackupDisksDiskDriverType>();
         Assert.HasCount(17, values);
     }
 
@@ -115,14 +116,14 @@ public class DomainBackupTest : TestBase
     [TestMethod]
     public void DomainbackupBackupEncryptionEngine()
     {
-        var values = Enum.GetValues(typeof(DomainbackupBackupEncryptionEngine));
+        var values = Enum.GetValues<DomainbackupBackupEncryptionEngine>();
         Assert.HasCount(1, values);
     }
 
     [TestMethod]
     public void DomainbackupBackupEncryptionFormat()
     {
-        var values = Enum.GetValues(typeof(DomainbackupBackupEncryptionFormat));
+        var values = Enum.GetValues<DomainbackupBackupEncryptionFormat>();
         Assert.HasCount(1, values);
     }
 
@@ -140,14 +141,14 @@ public class DomainBackupTest : TestBase
     [TestMethod]
     public void DomainbackupDisksDiskType()
     {
-        var values = Enum.GetValues(typeof(DomainbackupDisksDiskType));
+        var values = Enum.GetValues<DomainbackupDisksDiskType>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void DomainbackupMode()
     {
-        var values = Enum.GetValues(typeof(DomainbackupMode));
+        var values = Enum.GetValues<DomainbackupMode>();
         Assert.HasCount(2, values);
     }
 
@@ -165,7 +166,8 @@ public class DomainBackupTest : TestBase
     [TestMethod]
     public void DomainbackupServerTransport()
     {
-        var values = Enum.GetValues(typeof(DomainbackupServerTransport));
+        var values = Enum.GetValues<DomainbackupServerTransport>();
         Assert.HasCount(3, values);
     }
 }
+#pragma warning restore CA1515

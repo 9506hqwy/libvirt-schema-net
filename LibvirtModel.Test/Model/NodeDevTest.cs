@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class NodeDevTest : TestBase
 {
@@ -72,7 +73,7 @@ public class NodeDevTest : TestBase
     [TestMethod]
     public void DeviceCapabilityCapabilityFieldsAccess()
     {
-        var values = Enum.GetValues(typeof(DeviceCapabilityCapabilityFieldsAccess));
+        var values = Enum.GetValues<DeviceCapabilityCapabilityFieldsAccess>();
         Assert.HasCount(2, values);
     }
 
@@ -90,14 +91,14 @@ public class NodeDevTest : TestBase
     [TestMethod]
     public void DeviceCapabilityCapabilityTypeAttr()
     {
-        var values = Enum.GetValues(typeof(DeviceCapabilityCapabilityTypeAttr));
+        var values = Enum.GetValues<DeviceCapabilityCapabilityTypeAttr>();
         Assert.HasCount(17, values);
     }
 
     [TestMethod]
     public void DeviceCapstorageremoveableMediaAvailable()
     {
-        var values = Enum.GetValues(typeof(DeviceCapstorageremoveableMediaAvailable));
+        var values = Enum.GetValues<DeviceCapstorageremoveableMediaAvailable>();
         Assert.HasCount(2, values);
     }
 
@@ -228,7 +229,7 @@ public class NodeDevTest : TestBase
     [TestMethod]
     public void DeviceCapabilityPciExpressLinkValidity()
     {
-        var values = Enum.GetValues(typeof(DeviceCapabilityPciExpressLinkValidity));
+        var values = Enum.GetValues<DeviceCapabilityPciExpressLinkValidity>();
         Assert.HasCount(2, values);
     }
 
@@ -257,7 +258,7 @@ public class NodeDevTest : TestBase
     [TestMethod]
     public void DeviceCapabilityTypeAttr()
     {
-        var values = Enum.GetValues(typeof(DeviceCapabilityTypeAttr));
+        var values = Enum.GetValues<DeviceCapabilityTypeAttr>();
         Assert.HasCount(19, values);
     }
 
@@ -297,7 +298,7 @@ public class NodeDevTest : TestBase
     [TestMethod]
     public void DeviceDevnodeType()
     {
-        var values = Enum.GetValues(typeof(DeviceDevnodeType));
+        var values = Enum.GetValues<DeviceDevnodeType>();
         Assert.HasCount(2, values);
     }
 
@@ -323,3 +324,4 @@ public class NodeDevTest : TestBase
         this.AssertXml<DeviceParent>(expected);
     }
 }
+#pragma warning restore CA1515

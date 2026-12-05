@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class NetworkInterfaceTest : TestBase
 {
@@ -39,7 +40,7 @@ public class NetworkInterfaceTest : TestBase
     [TestMethod]
     public void BondInterfaceProtocolFamily()
     {
-        var values = Enum.GetValues(typeof(BondInterfaceProtocolFamily));
+        var values = Enum.GetValues<BondInterfaceProtocolFamily>();
         Assert.HasCount(2, values);
     }
 
@@ -90,7 +91,7 @@ public class NetworkInterfaceTest : TestBase
     [TestMethod]
     public void BondInterfaceBondElementArpmonValidate()
     {
-        var values = Enum.GetValues(typeof(BondInterfaceBondElementArpmonValidate));
+        var values = Enum.GetValues<BondInterfaceBondElementArpmonValidate>();
         Assert.HasCount(4, values);
     }
 
@@ -108,21 +109,21 @@ public class NetworkInterfaceTest : TestBase
     [TestMethod]
     public void BondInterfaceBondElementMiimonCarrier()
     {
-        var values = Enum.GetValues(typeof(BondInterfaceBondElementMiimonCarrier));
+        var values = Enum.GetValues<BondInterfaceBondElementMiimonCarrier>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void BondInterfaceBondElementMode()
     {
-        var values = Enum.GetValues(typeof(BondInterfaceBondElementMode));
+        var values = Enum.GetValues<BondInterfaceBondElementMode>();
         Assert.HasCount(7, values);
     }
 
     [TestMethod]
     public void BondInterfaceCommon()
     {
-        var values = Enum.GetValues(typeof(BondInterfaceCommon));
+        var values = Enum.GetValues<BondInterfaceCommon>();
         Assert.HasCount(1, values);
     }
 
@@ -162,7 +163,7 @@ public class NetworkInterfaceTest : TestBase
     [TestMethod]
     public void BridgeInterfaceBridgeInterfaceType()
     {
-        var values = Enum.GetValues(typeof(BridgeInterfaceBridgeInterfaceType));
+        var values = Enum.GetValues<BridgeInterfaceBridgeInterfaceType>();
         Assert.HasCount(3, values);
     }
 
@@ -202,7 +203,7 @@ public class NetworkInterfaceTest : TestBase
     [TestMethod]
     public void BridgeInterfaceType()
     {
-        var values = Enum.GetValues(typeof(BridgeInterfaceType));
+        var values = Enum.GetValues<BridgeInterfaceType>();
         Assert.HasCount(1, values);
     }
 
@@ -308,14 +309,14 @@ public class NetworkInterfaceTest : TestBase
     [TestMethod]
     public void EthernetInterfaceStartMode()
     {
-        var values = Enum.GetValues(typeof(EthernetInterfaceStartMode));
+        var values = Enum.GetValues<EthernetInterfaceStartMode>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void EthernetInterfaceType()
     {
-        var values = Enum.GetValues(typeof(EthernetInterfaceType));
+        var values = Enum.GetValues<EthernetInterfaceType>();
         Assert.HasCount(1, values);
     }
 
@@ -385,3 +386,4 @@ public class NetworkInterfaceTest : TestBase
         this.AssertXml<VlanInterfaceVlanDeviceInterface>(expected);
     }
 }
+#pragma warning restore CA1515

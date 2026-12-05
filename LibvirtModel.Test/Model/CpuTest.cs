@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class CpuTest : TestBase
 {
@@ -28,21 +29,21 @@ public class CpuTest : TestBase
     [TestMethod]
     public void GuestcpuCpuCacheLevel()
     {
-        var values = Enum.GetValues(typeof(GuestcpuCpuCacheLevel));
+        var values = Enum.GetValues<GuestcpuCpuCacheLevel>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void GuestcpuCpuCacheMode()
     {
-        var values = Enum.GetValues(typeof(GuestcpuCpuCacheMode));
+        var values = Enum.GetValues<GuestcpuCpuCacheMode>();
         Assert.HasCount(3, values);
     }
 
     [TestMethod]
     public void GuestcpuCpuCheck()
     {
-        var values = Enum.GetValues(typeof(GuestcpuCpuCheck));
+        var values = Enum.GetValues<GuestcpuCpuCheck>();
         Assert.HasCount(3, values);
     }
 
@@ -60,14 +61,14 @@ public class CpuTest : TestBase
     [TestMethod]
     public void GuestcpuCGuestcpuCpuFeaturePolicypuMatch()
     {
-        var values = Enum.GetValues(typeof(GuestcpuCpuFeaturePolicy));
+        var values = Enum.GetValues<GuestcpuCpuFeaturePolicy>();
         Assert.HasCount(5, values);
     }
 
     [TestMethod]
     public void GuestcpuCpuMatch()
     {
-        var values = Enum.GetValues(typeof(GuestcpuCpuMatch));
+        var values = Enum.GetValues<GuestcpuCpuMatch>();
         Assert.HasCount(3, values);
     }
 
@@ -85,14 +86,14 @@ public class CpuTest : TestBase
     [TestMethod]
     public void GuestcpuCpuMaxPhysAddrMode()
     {
-        var values = Enum.GetValues(typeof(GuestcpuCpuMaxPhysAddrMode));
+        var values = Enum.GetValues<GuestcpuCpuMaxPhysAddrMode>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void GuestcpuCpuMode()
     {
-        var values = Enum.GetValues(typeof(GuestcpuCpuMode));
+        var values = Enum.GetValues<GuestcpuCpuMode>();
         Assert.HasCount(4, values);
     }
 
@@ -110,7 +111,7 @@ public class CpuTest : TestBase
     [TestMethod]
     public void GuestcpuCpuModelFallback()
     {
-        var values = Enum.GetValues(typeof(GuestcpuCpuModelFallback));
+        var values = Enum.GetValues<GuestcpuCpuModelFallback>();
         Assert.HasCount(2, values);
     }
 
@@ -150,7 +151,7 @@ public class CpuTest : TestBase
     [TestMethod]
     public void GuestcpuNumaCacheAssociativity()
     {
-        var values = Enum.GetValues(typeof(GuestcpuNumaCacheAssociativity));
+        var values = Enum.GetValues<GuestcpuNumaCacheAssociativity>();
         Assert.HasCount(3, values);
     }
 
@@ -168,7 +169,7 @@ public class CpuTest : TestBase
     [TestMethod]
     public void GuestcpuNumaCachePolicy()
     {
-        var values = Enum.GetValues(typeof(GuestcpuNumaCachePolicy));
+        var values = Enum.GetValues<GuestcpuNumaCachePolicy>();
         Assert.HasCount(3, values);
     }
 
@@ -219,7 +220,7 @@ public class CpuTest : TestBase
     [TestMethod]
     public void GuestcpuNumaCellMemAccess()
     {
-        var values = Enum.GetValues(typeof(GuestcpuNumaCellMemAccess));
+        var values = Enum.GetValues<GuestcpuNumaCellMemAccess>();
         Assert.HasCount(2, values);
     }
 
@@ -248,7 +249,7 @@ public class CpuTest : TestBase
     [TestMethod]
     public void GuestcpuNumaInterconnectsBandwidthType()
     {
-        var values = Enum.GetValues(typeof(GuestcpuNumaInterconnectsBandwidthType));
+        var values = Enum.GetValues<GuestcpuNumaInterconnectsBandwidthType>();
         Assert.HasCount(3, values);
     }
 
@@ -266,7 +267,7 @@ public class CpuTest : TestBase
     [TestMethod]
     public void GuestcpuNumaInterconnectsLatencyType()
     {
-        var values = Enum.GetValues(typeof(GuestcpuNumaInterconnectsLatencyType));
+        var values = Enum.GetValues<GuestcpuNumaInterconnectsLatencyType>();
         Assert.HasCount(3, values);
     }
 
@@ -393,3 +394,4 @@ public class CpuTest : TestBase
         this.AssertXml<HostcpuSignature>(expected);
     }
 }
+#pragma warning restore CA1515

@@ -1,12 +1,13 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class BasicTypesTest : TestBase
 {
     [TestMethod]
     public void Archnames()
     {
-        var values = Enum.GetValues(typeof(Archnames));
+        var values = Enum.GetValues<Archnames>();
         Assert.HasCount(35, values);
     }
 
@@ -24,7 +25,7 @@ public class BasicTypesTest : TestBase
     [TestMethod]
     public void HostdevDriverName()
     {
-        var values = Enum.GetValues(typeof(HostdevDriverName));
+        var values = Enum.GetValues<HostdevDriverName>();
         Assert.HasCount(3, values);
     }
 
@@ -53,7 +54,7 @@ public class BasicTypesTest : TestBase
     [TestMethod]
     public void LinkState()
     {
-        var values = Enum.GetValues(typeof(LinkState));
+        var values = Enum.GetValues<LinkState>();
         Assert.HasCount(7, values);
     }
 
@@ -101,3 +102,4 @@ public class BasicTypesTest : TestBase
         this.AssertXml<Zpci>(expected);
     }
 }
+#pragma warning restore CA1515

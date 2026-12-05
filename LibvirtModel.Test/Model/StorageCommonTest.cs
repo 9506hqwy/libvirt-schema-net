@@ -1,5 +1,6 @@
 ﻿namespace LibvirtModel.Test.Model;
 
+#pragma warning disable CA1515
 [TestClass]
 public class StorageCommonTest : TestBase
 {
@@ -39,14 +40,14 @@ public class StorageCommonTest : TestBase
     [TestMethod]
     public void StorageEncryptionEngine()
     {
-        var values = Enum.GetValues(typeof(StorageEncryptionEngine));
+        var values = Enum.GetValues<StorageEncryptionEngine>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void StorageEncryptionFormat()
     {
-        var values = Enum.GetValues(typeof(StorageEncryptionFormat));
+        var values = Enum.GetValues<StorageEncryptionFormat>();
         Assert.HasCount(5, values);
     }
 
@@ -163,14 +164,14 @@ public class StorageCommonTest : TestBase
     [TestMethod]
     public void StorageUnixSocketSourceMode()
     {
-        var values = Enum.GetValues(typeof(StorageUnixSocketSourceMode));
+        var values = Enum.GetValues<StorageUnixSocketSourceMode>();
         Assert.HasCount(2, values);
     }
 
     [TestMethod]
     public void StorageUnixSocketSourceType()
     {
-        var values = Enum.GetValues(typeof(StorageUnixSocketSourceType));
+        var values = Enum.GetValues<StorageUnixSocketSourceType>();
         Assert.HasCount(1, values);
     }
 
@@ -188,7 +189,8 @@ public class StorageCommonTest : TestBase
     [TestMethod]
     public void StorageSecretType()
     {
-        var values = Enum.GetValues(typeof(StorageSecretType));
+        var values = Enum.GetValues<StorageSecretType>();
         Assert.HasCount(1, values);
     }
 }
+#pragma warning restore CA1515
